@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        /* text-align: center; */
+        padding-top: 100px;
+        transition: 0.3s;
+        background-color: white;
+        color: black;
+    }
+
+    h3 {
+        font-size: 30px;
+        transition: 0.3s;
+    }
+
+    button {
+        padding: 10px 18px;
+        margin: 5px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 18px;
+    }
+
+    .dark-mode {
+        background-color: #121212;
+        color: white;
+    }
+
+    .dark-mode button {
+        background-color: #333;
+        color: white;
+    }
+
+    .light-mode button {
+        background-color: #f0f0f0;
+        color: black;
+    }
+</style>
+</head>
+<body>
+    <button onclick="toggleMode()">🌙 Dark / ☀ Light</button>
+    <h2>change Text Using Dom</h2>
+    <h2 id="title">Old Heading</h2>
+    <button onclick="changeText()">Change Text</button>
+
+
+    <script>
+        function changeText(){
+            document.getElementById('title').innerHTML = "New Heading";
+        }
+    </script>
+
+<h2>change Text Color Using Dom</h2>
+<h2 id="msg">Honda Baby</h2>
+<button onclick="changeColor()">Change Color</button>
+
+
+<script>
+    function changeColor(){
+        document.getElementById('msg').style.color = "Red";
+    }
+</script>
+
+
+<hr>
+
+<h2>change Img Using Dom</h2>
+<img src="/img/travel3.jpeg" alt="" id="travel3" width="300px">
+<button onclick="changeImg()">Change Img</button>
+
+
+<script>
+    function changeImg(){
+        document.getElementById('travel3').src = "/img/travel1.jpeg";
+    }
+</script>
+
+
+<hr>
+<h1>Input From Use And Display</h1>
+<input type="text" placeholder="Enter Name" id="nameinput">
+<button onclick="showName()">Submit</button>
+<h2 style="color: red;" id="output"></h2>
+
+<script>
+    function showName(){
+        let name = document.getElementById('nameinput').value;
+        document.getElementById('output').innerHTML = "Hello Its " + name;
+    }
+</script>
+
+
+<hr>
+<h2>Change Text Using DOM</h2>
+<h3 id="kk">Kaustubh</h3>
+<button onclick="increaseSize()">+</button>
+<button onclick="decreaseSize()">-</button>
+
+
+<script>
+    let size = 30;
+
+    function increaseSize() {
+        size ++;
+        document.getElementById('kk').style.fontSize = size + "px";
+    }
+
+    function decreaseSize() {
+        size --;
+        document.getElementById('kk').style.fontSize = size + "px";
+    }
+
+    function toggleMode() {
+            document.body.classList.toggle("dark-mode");
+        }
+</script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Counter</title>
+</head>
+
+<body>
+
+    <h1>Counter</h1>
+    <h2 id="count">0</h2>
+
+    <button onclick="startCounter()" style="background-color: black; color: white;">
+        Start
+    </button>
+
+    <button onclick="stopCounter()" style="background-color: red; color: white;">
+        Stop
+    </button>
+
+    <script>
+        let count = 0;
+        let counter = null;
+
+        function startCounter() {
+            if (counter !== null) return;
+            counter = setInterval(function () {
+                count++;
+                document.getElementById("count").innerHTML = count;
+            }, 1000);
+        }
+
+        function stopCounter() {
+            clearInterval(counter);
+            counter = null;
+        }
+        startCounter();
+    </script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Real Time Example -->
+    <!-- Youtube Views , Instgram Post Likes , Bank Balance , Add To Cart-->
+
+    <!-- <script>
+        function outer(){
+            let x = 10;
+
+            function inner(){
+                document.write(x);
+            }
+            return inner;
+        }
+        let f = outer();
+        f();
+    </script> -->
+
+
+
+
+    <!-- Add To cart Example -->
+    <script>
+        function cart() {
+            let item = 0;
+
+
+            return function () {
+                item++;
+                console.log("Item In Cart :", item);
+            }
+        }
+        let additem = cart();
+        additem();
+        additem();
+    </script>
+</body>
+
+</html>

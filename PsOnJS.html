@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PS On Js</title>
+    <link rel="" href="ALLJS.js">
+</head>
+<body>
+    <button onclick="alert('This is Inline')">Inline</button>
+
+    <script>
+        function showmsgg(){
+          alert('This is Internal');
+        }
+        
+    </script>
+    <button onclick="showmsgg('This is Internal')">INT</button>
+    <script src="/js/ALLJS.js" type="text/javascript"></script>
+    <button onclick="showmsg('This is Ext')">Ext</button>
+</body>
+</html>
